@@ -25,10 +25,7 @@ I've spent two decades at the intersection of **technology, policy, and public s
 - **PhD**, Public Administration and Public Affairs. Dissertation: [*An Organizational Analysis of Publishing the People's Code*](https://vtechworks.lib.vt.edu/items/ba831b9c-9422-45f1-bcdd-f82ef8524897)
 
 ### 🌱 Open source
-I've contributed accessibility fixes to [Apache Fineract](https://github.com/apache/fineract-backoffice-ui), [PyData Sphinx Theme](https://github.com/pydata/pydata-sphinx-theme), [Jupyter Chat](https://github.com/jupyterlab/jupyter-chat), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm), [CKAN](https://github.com/ckan/ckan), [USWDS](https://github.com/uswds/uswds), [Web Experience Toolkit](https://github.com/wet-boew/wet-boew), [GC Design System](https://github.com/cds-snc/gcds-docs), [repo-scaffolder](https://github.com/DSACMS/repo-scaffolder) and [OSPOlogy](https://github.com/todogroup/ospology). I'm taking a break from open source contributions for now.
+I've contributed accessibility fixes to [Apache Fineract](https://github.com/apache/fineract-backoffice-ui), [PyData Sphinx Theme](https://github.com/pydata/pydata-sphinx-theme), [Jupyter Chat](https://github.com/jupyterlab/jupyter-chat), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm), [CKAN](https://github.com/ckan/ckan), [USWDS](https://github.com/uswds/uswds), [Web Experience Toolkit](https://github.com/wet-boew/wet-boew), [GC Design System](https://github.com/cds-snc/gcds-docs), [repo-scaffolder](https://github.com/DSACMS/repo-scaffolder) and [OSPOlogy](https://github.com/todogroup/ospology).
 
 ### 📊 Writing & analysis
 - **[Government Open Source: An Analysis](https://joecastle.dev/gov-oss-analysis/)** ([repo](https://github.com/opensource-joe/gov-oss-analysis)): a census of the 1,079 government GitHub organizations on `governments.yml`: 75,638 public repos, how much is still maintained, and how much accepts outside contributions.
-
-### 📫 Connect
-- **LinkedIn:** [linkedin.com/in/jrcastle](https://www.linkedin.com/in/jrcastle)
